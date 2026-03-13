@@ -1,40 +1,89 @@
-# Hi there, I'm Sourabh Kumrawat 👋
+# Hi 👋 I'm Sourabh Kumrawat
 
-## About Me
-👨‍💻 I am an **Azure Cloud & DevOps Engineer** with over 5 years of experience. My expertise lies in **Azure**, **DevOps**, **PowerShell**, **SQL**, and building secure, efficient, and cost-effective cloud solutions. I enjoy sharing my knowledge through my YouTube channel and educational websites, helping others learn about technology in an easy-to-understand manner.
+☁️ **Cloud & Platform Engineer**  
+📍 Kuala Lumpur, Malaysia  
+💼 7+ years in Cloud, DevOps & Platform Engineering  
 
-## 🌟 Projects
-- **[Azure Cost Optimization and Recommendation Tool](#)**: Provides in-depth cost analysis and upgrade/downgrade recommendations to optimize the cost consumption of various cloud resources.
-- **[Bastion KPI Monitoring Solution](#)**: Implements various KPIs to monitor bastion components and automate these KPIs using Azure Function Apps and Linux VMs.
-- **[Azure DevOps Security Scanner](#)**: Implemented security controls for ADO artifacts, such as various org/project settings, build/release configurations, service connections, and agent pools.
-- **[Secure DevOps Kit for Azure](#)**: Implemented security controls for Azure subscription and its resources.
-- **[ADOScanner Tool](#)**: Developed a PowerShell-based security scanner tool for Azure DevOps, enhancing security and performance.
+I specialize in building and supporting **scalable cloud platforms, automation systems, and reliable production infrastructure**.  
+Currently working at **Domino’s Pizza Enterprises**, focusing on **automation, observability, CI/CD, and platform reliability**.
 
-## 🛠️ Skills
-- **Languages**: ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-- **Frameworks/Tools**: ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azure-devops&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=power-bi&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-5B8CFF?style=flat-square&logo=continuous-integration&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-000000?style=flat-square&logo=yaml&logoColor=white) ![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-- **Technologies**: Azure PaaS Services, ARM Templates, SQL, KQL
+---
 
-## 📜 Certifications
-- **Microsoft Certified: Azure Fundamentals (Az-900)**
-- **Microsoft Certified: Security Compliance and Identity Fundamentals (SC-900)**
-- **DevOps Foundation - Jenkins & Terraform**
+## 🛠 Tech Stack
 
-## 🏆 Achievements
-- **YouTube Channel**: Achieved 33,000 subscribers on [CYBEROST](https://www.youtube.com/channel/UCy6E3GTRuLb85-7vwd7pvDg), where I share knowledge about hacking and security.
-- **Educational Website**: Created [AIBOOK](https://aibook.in), a Hindi educational site for AI and Data Science terminologies, recognized by the university after hitting 20K unique visitors in one year.
-- **AI Educational Articles**: Developed [AISmartClass](https://aismartclass.net) for university students to find the best and easy-to-understand artificial intelligence notes.
+- **Cloud & Infrastructure:**  ![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## 📫 Contact Me
-- **Email**: [sourabhkumrawat02@gmail.com](mailto:sourabhkumrawat02@gmail.com)
-- **LinkedIn**: [Sourabh Kumrawat](#https://linkedin.com/in/sourabh-kumrawat)
+- **Data Platforms & Integration:**  ![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-56B9EB?logo=snowflake&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1)
+![REST API](https://img.shields.io/badge/REST-API-blue)
 
+- **DevOps & CI/CD:**  ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+- **Programming & Automation:**  ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?logo=gnu-bash&logoColor=white)
+
+- **Monitoring & Observability:**  ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+![New Relic](https://img.shields.io/badge/NewRelic-008C99?logo=newrelic&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0078D4?logo=microsoftazure&logoColor=white)
+
+---
 ## 💼 Experience
-- **Cloud Operations Engineer** at Dominos (11/2022 - Present)
-- **Senior Associate Consultant** at Infosys (02/2022 - 11/2022)
-- **System Engineer** at Tata Consultancy Services (07/2019 – 02/2022)
 
-## 🎓 Education
-- **Bachelor of Engineering** in Computer Science from RGPV University Bhopal, India (07/2015 - 06/2019)
+#### 🍕 Senior Cloud Operations Engineer  
+**Domino’s Pizza Enterprises** — Kuala Lumpur, Malaysia  
+📅 Nov 2023 – Present  
 
-Feel free to explore my repositories to see my work and contributions.
+- Leading platform operations and automation initiatives for production systems  
+- Built automation tools reducing operational effort by **7–10 hours per week**  
+- Developed an **AI-powered investigation tool** to analyze order issues and accelerate troubleshooting  
+- Monitor production systems, respond to alerts, and maintain platform reliability  
+- Collaborate with engineering teams to improve platform stability and operational efficiency  
+
+
+#### ☁️ Senior Associate Consultant  
+**Infosys** — Hyderabad, India  
+📅 Feb 2022 – Nov 2023  
+
+- Developed a **Python-based cloud optimization platform** for AT&T to analyze infrastructure usage  
+- Built **Azure DevOps CI/CD pipelines** to automate deployment of cloud platform components  
+- Implemented automated resource scanning and configuration backup capabilities  
+- Automated reporting and data extraction workflows to reduce manual effort  
+
+
+#### 🔐 System Engineer  
+**Tata Consultancy Services** — Indore, India  
+📅 Jul 2019 – Feb 2022  
+
+- Contributed to the development of **Azure Security Kit (AzSK)** and Azure DevOps Scanner  
+- Implemented security controls and platform features using **PowerShell, C#, and .NET Core**  
+- Built capabilities such as **incremental scanning and inactive resource detection**  
+- Participated in end-to-end feature delivery including design, development, deployment, and support
+
+---
+
+## 🏆 Certifications
+
+- Microsoft Certified: **DevOps Engineer Expert (AZ-400)**
+- Microsoft Certified: **Azure Administrator Associate (AZ-104)**
+- Microsoft Certified: **Fabric Data Engineer Associate (DP-700)**
+- AWS Certified **Cloud Practitioner**
+- **Infrastructure as Code with Terraform**
+- **MLOps – Machine Learning Operations** (Duke University)
+
+---
+## 📫 Connect With Me
+
+📧 **Email:** sourabhkumrawat02@gmail.com  
+💼 **LinkedIn:** https://linkedin.com/in/sourabh-kumrawat  
+
+---
+
+⭐ Interested in **platform engineering, automation, cloud infrastructure, and observability**.
