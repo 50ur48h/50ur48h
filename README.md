@@ -41,31 +41,13 @@ Currently working at **Domino’s Pizza Enterprises**, focusing on **automation,
 **Domino’s Pizza Enterprises** — Kuala Lumpur, Malaysia  
 📅 Nov 2023 – Present  
 
-- Leading platform operations and automation initiatives for production systems  
-- Built automation tools reducing operational effort by **7–10 hours per week**  
-- Developed an **AI-powered investigation tool** to analyze order issues and accelerate troubleshooting  
-- Monitor production systems, respond to alerts, and maintain platform reliability  
-- Collaborate with engineering teams to improve platform stability and operational efficiency  
-
-
 #### ☁️ Senior Associate Consultant  
 **Infosys** — Hyderabad, India  
 📅 Feb 2022 – Nov 2023  
 
-- Developed a **Python-based cloud optimization platform** for AT&T to analyze infrastructure usage  
-- Built **Azure DevOps CI/CD pipelines** to automate deployment of cloud platform components  
-- Implemented automated resource scanning and configuration backup capabilities  
-- Automated reporting and data extraction workflows to reduce manual effort  
-
-
 #### 🔐 System Engineer  
 **Tata Consultancy Services** — Indore, India  
-📅 Jul 2019 – Feb 2022  
-
-- Contributed to the development of **Azure Security Kit (AzSK)** and Azure DevOps Scanner  
-- Implemented security controls and platform features using **PowerShell, C#, and .NET Core**  
-- Built capabilities such as **incremental scanning and inactive resource detection**  
-- Participated in end-to-end feature delivery including design, development, deployment, and support
+📅 Jul 2019 – Feb 2022 
 
 ---
 
@@ -74,7 +56,6 @@ Currently working at **Domino’s Pizza Enterprises**, focusing on **automation,
 - Microsoft Certified: **DevOps Engineer Expert (AZ-400)**
 - Microsoft Certified: **Azure Administrator Associate (AZ-104)**
 - Microsoft Certified: **Fabric Data Engineer Associate (DP-700)**
-- AWS Certified **Cloud Practitioner**
 - **Infrastructure as Code with Terraform**
 - **MLOps – Machine Learning Operations** (Duke University)
 
