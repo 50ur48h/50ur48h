@@ -1,4 +1,4 @@
-# Hi 👋 I'm Sourabh Kumrawat
+# Hi I'm Sourabh Kumrawat
 
 ☁️ **Cloud & Platform Engineer**  
 📍 Kuala Lumpur, Malaysia  
